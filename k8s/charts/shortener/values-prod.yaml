@@ -1,6 +1,6 @@
 # Production overrides, used by the Argo CD Application.
 image:
-  repository: ghcr.io/usernammy/shortener
+  repository: ghcr.io/amiao382/shortener
   tag: latest # replace with sha-<commit> for immutable deploys
 
 ingress:
